@@ -1,0 +1,19 @@
+{
+  "title": "Grouping repeated reports at each site leaves the convex-hull area unchanged when each site keeps a report",
+  "abstract": "We test when repeated newspaper reports can change a map of felt shaking. We prove that grouping repeats at each site leaves the convex-hull area unchanged if each site keeps a report and the map uses one point per site. For the 17 May 1906 aftershock, five selected Salinas items gave two or three report units if three similar items shared a source. Under the USGS site assignment, Salinas kept two local reports. It met a threshold of one report but did not meet a threshold of three.",
+  "keywords": [
+    "historical earthquakes",
+    "newspaper reports",
+    "source dependence",
+    "felt shaking",
+    "1906 San Francisco earthquake"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:1d033f6cef04f4074875c53884f4cdad40e04a6075c34f7781cdb95eca24bbfd"
+    },
+    {
+      "target": "https://doi.org/10.3133/ofr0237"
+    }
+  ]
+}
